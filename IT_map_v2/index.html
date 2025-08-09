@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MTU Serbia IT Map</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-left">
+      <a href="#"><img src="img/logo.png" alt="Logo" class="logo" id="logo" /></a>
+      <button id="menu-toggle" style="background:none; border:none; color:white; font-size:22px; cursor:pointer;">☰</button>
+    </div>
+    <div class="navbar-right">
+      <ul class="nav-links">
+        <li><a href="#" id="home-link" data-section="home" data-image="home.jpg">Home</a></li>
+
+        <li class="dropdown">
+          <a href="#">Administration B1</a>
+          <ul class="dropdown-menu">
+            <li><a href="#" data-section="mls" data-image="mls.jpg">MLS</a></li>
+            <li><a href="#" data-section="facility" data-image="Facility.jpg">Facility</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Administration B2</a>
+          <ul class="dropdown-menu">
+            <li><a href="#" data-section="lab_line" data-image="lab_line.jpg">Lab & Line Managers</a></li>
+            <li><a href="#" data-section="ppc" data-image="ppc.jpg">PPC</a></li>
+            <li><a href="#" data-section="engineers" data-image="inz.jpg">Engineers</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Administration B3</a>
+          <ul class="dropdown-menu">
+            <li><a href="#" data-section="office" data-image="adminoffice.jpg">Office</a></li>
+            <li><a href="#" data-section="open_space_1" data-image="adminspace1.jpg">Open Space 1</a></li>
+            <li><a href="#" data-section="open_space_2" data-image="adminspace2.jpg">Open Space 2</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Logistic</a>
+          <ul class="dropdown-menu">
+            <li><a href="#" data-section="log_office" data-image="logoffice.jpg">Office</a></li>
+            <li><a href="#" data-section="logistic_area" data-image="logistic.jpg">Logistic Area</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Shopfloor</a>
+          <ul class="dropdown-menu">
+            <li><a href="#" data-section="shopfloor_area" data-image="shopfloor.jpg">Shopfloor Area</a></li>
+            <li><a href="#" data-section="wastewater" data-image="wastewoter.jpg">Wastewater</a></li>
+            <li><a href="#" data-section="cleaning_ndt" data-image="cleaning_ndt.jpg">Cleaning & NDT</a></li>
+            <li><a href="#" data-section="plating" data-image="plating.jpg">Plating</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Gate</a>
+          <ul class="dropdown-menu">
+            <li><a href="#" data-section="gate1" data-image="gate1.jpg">Gate 1</a></li>
+            <li><a href="#" data-section="gate2" data-image="gate2.jpg">Gate 2</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="main-container">
+    <div class="form-container">
+      <label>Device Type:</label>
+      <select id="device-type">
+        <option value="Printer">Printer</option>
+        <option value="Multi User PC">Multi User PC</option>
+        <option value="Industrial PC">Industrial PC</option>
+      </select>
+      <label>Device Name:</label>
+      <input type="text" id="device-name" placeholder="Enter name" />
+      <button id="add-device-btn">Add Device</button>
+    </div>
+
+    <div class="image-container" id="image-container" style="position: relative;">
+      <img id="floorplan" src="" alt="Floor Plan" draggable="false" />
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; Aleksandar Stojaković | FIRE IT</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
